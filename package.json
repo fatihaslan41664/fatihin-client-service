@@ -1,0 +1,16 @@
+{
+  "name": "fatihin-client-service",
+  "version": "1.0.0",
+  "description": "Reusable Angular HTTP Client Service",
+  "main": "src/fatihin-client.service.ts",
+  "types": "src/fatihin-client.service.ts",
+  "scripts": {},
+  "keywords": ["angular", "http", "service", "client", "rest"],
+  "author": "Fatih Çelebi",
+  "license": "kullan kardesim",
+  "peerDependencies": {
+    "@angular/core": "^19.0.0",
+    "@angular/common": "^19.0.0",
+    "rxjs": "^7.0.0"
+  }
+}
